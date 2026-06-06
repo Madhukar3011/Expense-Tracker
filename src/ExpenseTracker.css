@@ -1,0 +1,55 @@
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.box{
+    padding-top: 30px;
+    height: 168px;
+    width: 500px;
+    border: 2px solid pink;
+    border-radius: 10px;
+    background-color: rgba(255, 228, 196, 0.303);
+
+}
+
+
+.title{
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 15px ;
+    width: 250px;
+    border: 2px solid pink;
+    border-radius: 10px;
+    background-color: rgb(238, 238, 165);
+}
+
+.amount{
+    margin-right: 10px;
+    padding: 15px;
+    width: 150px;
+    border: 2px solid pink;
+    border-radius: 10px;
+    background-color: rgb(230, 230, 154);
+}
+
+.add{
+    padding: 10px;
+    width: 118px;
+    margin-top: 20px;
+    margin-left: 200px;
+    border: 2px solid pink;
+    border-radius: 10px;
+    background-color: aqua;
+    transition: 0.3s;
+}
+
+.add:hover{
+    cursor: pointer;
+    background-color: rgb(129, 7, 98);
+    color: aqua;
+    transform: scale(1.1);
+}
